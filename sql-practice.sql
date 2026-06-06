@@ -1,3 +1,14 @@
 UPDATE users SET firstName = 'Jane', lastName = 'Doe' WHERE username = 'jdoe';
 UPDATE users SET firstName = 'Jane' WHERE lastName = 'Doe';
-select * from users;
+select * from users; 
+DELETE FROM users WHERE username = 'jdoe';
+SELECT firstName, lastName FROM users WHERE lastName = 'Doe';
+SELECT * FROM users WHERE lastName = 'Doe' AND firstName = 'John';
+SELECT * FROM users WHERE lastName = 'Doe' AND (firstName = 'John' OR firstName = 'Jane');
+SELECT firstName AS First, lastName AS Last FROM users;
+SELECT username, age + 10 AS ageIn10Years FROM users;
+SELECT concat(firstName, ' ', lastName) AS fullName FROM users;
+SELECT * FROM users ORDER BY age DESC;
+SELECT * FROM users ORDER BY lastName ASC, firstName ASC;
+SELECT * FROM users LIMIT 5;
+SELECT * FROM users LIMIT 5 OFFSET 5;
